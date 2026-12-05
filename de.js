@@ -242,5 +242,29 @@ window.PORTFOLIO_DE = {
   "A lightweight inventory and shop management tool that syncs to Google Sheets as its backend.":
     "Ein leichtgewichtiges Werkzeug für Inventar und Ladenverwaltung, das Google Sheets als Backend nutzt.",
   "Not the hardest engineering here, and it earns its slot for a different reason: it was built for a non-technical owner's daily workflow, and it skips a database because a spreadsheet they already understand does the job.":
-    "Nicht die schwierigste Technik hier — der Platz ist anders verdient: gebaut für den Alltag eines nicht-technischen Inhabers, ohne Datenbank, weil die ihm bekannte Tabelle die Aufgabe erfüllt."
+    "Nicht die schwierigste Technik hier — der Platz ist anders verdient: gebaut für den Alltag eines nicht-technischen Inhabers, ohne Datenbank, weil die ihm bekannte Tabelle die Aufgabe erfüllt.",
+  "Robotics": "Robotik",
+  "Isaac Sim · NEURA arms · NeuraPy": "Isaac Sim · NEURA-Roboter · NeuraPy",
+  "Nov 2026 — present": "Nov. 2026 — heute",
+  "Robotics Researcher": "Robotik-Forscher",
+  "AI & Robotics Lab — Hochschule Koblenz": "KI- und Robotiklabor — Hochschule Koblenz",
+  "Robot programming, simulation and sim-to-real deployment on the lab's NEURA collaborative arms, using NVIDIA Isaac Sim and digital twins to take robot behaviour from simulation onto real hardware.":
+    "Roboterprogrammierung, Simulation und Sim-to-Real-Transfer an den kollaborativen NEURA-Roboterarmen des Labors — mit NVIDIA Isaac Sim und digitalen Zwillingen von der Simulation auf die reale Hardware.",
+  "2024 — 2026 · now advisor": "2024 — 2026 · jetzt Berater",
+  "Grew the club to 1,500+ members and a 20-person board. Handed over in 2026; still advising.":
+    "Club auf über 1.500 Mitglieder und einen 20-köpfigen Vorstand ausgebaut. 2026 übergeben; weiterhin beratend tätig.",
+  "Scratch Robot Blocks": "Scratch Robot Blocks",
+  "HS Koblenz robotics lab — in progress": "Robotiklabor HS Koblenz — in Arbeit",
+  "Block-based programming for a NEURA LARA 8 arm, built as an Isaac Sim 6.2 extension.":
+    "Blockbasierte Programmierung für einen NEURA LARA 8, umgesetzt als Isaac-Sim-6.2-Erweiterung.",
+  "Each block maps to a robot move. Programs run first on the lab's digital twin of the arm with its OnRobot 2FG7 gripper, then go to the real robot through NeuraPy. One INIT ROBOT block brings up arm and gripper together.":
+    "Jeder Block entspricht einer Roboterbewegung. Programme laufen zuerst am digitalen Zwilling des Arms mit OnRobot-2FG7-Greifer und gehen dann über NeuraPy an den echten Roboter. Ein einziger INIT-ROBOT-Block initialisiert Arm und Greifer gemeinsam.",
+  "Lab project — in progress": "Laborprojekt — in Arbeit",
+  "ESP32-S3 Power & Motor Controller": "ESP32-S3 Leistungs- und Motorcontroller",
+  "HS Koblenz group project — in progress": "Gruppenprojekt HS Koblenz — in Arbeit",
+  "Compact power and motor-control board around an ESP32-S3-WROOM-1, designed in KiCad.":
+    "Kompakte Leistungs- und Motorsteuerplatine mit ESP32-S3-WROOM-1, entworfen in KiCad.",
+  "Group PCB project at Hochschule Koblenz: power stage and motor drivers on one small board, built around the ESP32-S3-WROOM-1 (N16R8) module.":
+    "Gruppenprojekt an der Hochschule Koblenz: Leistungsstufe und Motortreiber auf einer kleinen Platine, aufgebaut um das Modul ESP32-S3-WROOM-1 (N16R8).",
+  "In progress": "In Arbeit"
 };
